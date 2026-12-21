@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" fill="none" role="img" aria-label="Ilustração esquemática de limpeza e higienização de ar-condicionado">
+  <defs>
+    <linearGradient id="ac-card-bg" x1="0" y1="0" x2="560" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="100%" stop-color="#0B223C"/>
+    </linearGradient>
+    <linearGradient id="ac-unit" x1="90" y1="30" x2="470" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF6FF"/>
+      <stop offset="100%" stop-color="#B8E0FA"/>
+    </linearGradient>
+    <linearGradient id="ac-wave" x1="0" y1="120" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="220" rx="16" fill="url(#ac-card-bg)"/>
+  <!-- Grade técnica sutil -->
+  <g stroke="#5EEAD4" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="55" x2="560" y2="55"/>
+    <line x1="0" y1="110" x2="560" y2="110"/>
+    <line x1="0" y1="165" x2="560" y2="165"/>
+    <line x1="140" y1="0" x2="140" y2="220"/>
+    <line x1="280" y1="0" x2="280" y2="220"/>
+    <line x1="420" y1="0" x2="420" y2="220"/>
+  </g>
+  <!-- Evaporadora split -->
+  <rect x="95" y="28" width="370" height="92" rx="14" fill="url(#ac-unit)"/>
+  <rect x="110" y="40" width="340" height="40" rx="8" fill="#FFFFFF" opacity="0.72"/>
+  <!-- Serpentina visível em detalhe técnico -->
+  <g stroke="#00C2FF" stroke-width="2" opacity="0.55">
+    <line x1="126" y1="48" x2="126" y2="72"/>
+    <line x1="138" y1="48" x2="138" y2="72"/>
+    <line x1="150" y1="48" x2="150" y2="72"/>
+    <line x1="162" y1="48" x2="162" y2="72"/>
+    <line x1="174" y1="48" x2="174" y2="72"/>
+    <line x1="186" y1="48" x2="186" y2="72"/>
+    <line x1="198" y1="48" x2="198" y2="72"/>
+    <line x1="210" y1="48" x2="210" y2="72"/>
+  </g>
+  <circle cx="430" cy="60" r="4.5" fill="#00C2FF"/>
+  <rect x="116" y="90" width="328" height="20" rx="5" fill="#0B223C"/>
+  <line x1="126" y1="100" x2="434" y2="100" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Linhas de ar higienizado -->
+  <g stroke="url(#ac-wave)" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M160 124 C150 154 132 178 112 204"/>
+    <path d="M220 124 C215 156 208 180 198 206"/>
+    <path d="M280 124 C280 156 280 182 280 208"/>
+    <path d="M340 124 C345 156 352 180 362 206"/>
+    <path d="M400 124 C410 154 428 178 448 204"/>
+  </g>
+  <!-- Ícones de pureza -->
+  <path d="M74 52 L77 60 L85 63 L77 66 L74 74 L71 66 L63 63 L71 60 Z" fill="#5EEAD4"/>
+  <path d="M490 66 L493 73 L500 76 L493 79 L490 86 L487 79 L480 76 L487 73 Z" fill="#00C2FF"/>
+</svg>
