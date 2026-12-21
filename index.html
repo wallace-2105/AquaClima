@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AquaClima — Limpeza de Ar-Condicionado e Hidrojateamento</title>
+  <meta name="description" content="Limpeza profissional de ar-condicionado (split, janela, cassete e piso-teto) e hidrojateamento de alta pressão para fachadas, calçadas, garagens e quintais. Peça seu orçamento pelo WhatsApp.">
+  <meta name="theme-color" content="#05080F">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AquaClima — Ar limpo. Áreas impecáveis.">
+  <meta property="og:description" content="Limpeza profissional de ar-condicionado e hidrojateamento com equipamento de alta pressão. Atendimento rápido e orçamento sem compromisso via WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts (Space Grotesk + Inter com preconnect e display=swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Folhas de estilo modulares (ordem obrigatória: base -> components -> sections -> effects -> responsive) -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/effects.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Dados estruturados Schema.org (valores de exemplo sincronizáveis com config.js) -->
+  <script type="application/ld+json" id="seo-jsonld">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "AquaClima",
+      "description": "Limpeza profissional de ar-condicionado (split, janela, cassete e piso-teto) e hidrojateamento de alta pressão para áreas externas e internas.",
+      "telephone": "+5511948947933",
+      "areaServed": "Grande São Paulo",
+      "serviceType": [
+        "Limpeza de ar-condicionado",
+        "Higienização de ar-condicionado",
+        "Hidrojateamento de alta pressão"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Link de acessibilidade para pular direto ao conteúdo -->
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- 6.O Barra de progresso de scroll -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress__bar"></div>
+  </div>
+
+  <!-- 6.M Aurora e blobs de fundo com parallax leve -->
+  <div class="bg-aurora" aria-hidden="true">
+    <div class="aurora-blob aurora-blob--1" data-parallax="0.06"></div>
+    <div class="aurora-blob aurora-blob--2" data-parallax="-0.05"></div>
+    <div class="aurora-blob aurora-blob--3" data-parallax="0.08"></div>
+    <div class="aurora-blob aurora-blob--4" data-parallax="-0.04"></div>
+  </div>
+
+  <!-- 6.C Cursor personalizado (somente desktop pointer: fine) -->
+  <div id="custom-cursor" class="custom-cursor is-hidden" aria-hidden="true">
+    <div class="custom-cursor__ring"></div>
+    <div class="custom-cursor__dot"></div>
+  </div>
+
+  <!-- 5.1 Loader inicial (primeira visita da sessão, ~1,2s) -->
+  <div id="page-loader" class="page-loader" aria-hidden="false">
+    <div class="loader-water">
+      <svg class="loader-water__crest" viewBox="0 0 1200 32" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 16 Q 75 0 150 16 T 300 16 T 450 16 T 600 16 T 750 16 T 900 16 T 1050 16 T 1200 16 V32 H0 Z"/>
+      </svg>
+    </div>
+    <div class="loader-center">
+      <svg class="loader-drop" viewBox="0 0 34 46" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="loader-drop-grad" x1="6" y1="4" x2="28" y2="42" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#5EEAD4"/>
+            <stop offset="100%" stop-color="#00C2FF"/>
+          </linearGradient>
+        </defs>
+        <path d="M17 2C17 2 3 18.2 3 28.5C3 36.5081 9.26801 43 17 43C24.732 43 31 36.5081 31 28.5C31 18.2 17 2 17 2Z" fill="url(#loader-drop-grad)"/>
+      </svg>
+      <span class="loader-brand" data-brand-name>AquaClima</span>
+    </div>
+  </div>
+
+  <!-- 5.2 Header fixo -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="AquaClima - Voltar ao início">
+        <svg class="brand__logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdr-logo-grad" x1="14" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5EEAD4"/>
+              <stop offset="55%" stop-color="#00C2FF"/>
+              <stop offset="100%" stop-color="#0B3B66"/>
+            </linearGradient>
+          </defs>
+          <path d="M32 6C32 6 13 25.4 13 38.5C13 48.9934 21.5066 57.5 32 57.5C42.4934 57.5 51 48.9934 51 38.5C51 25.4 32 6 32 6Z" fill="url(#hdr-logo-grad)"/>
+          <path d="M21 38.5C21 31.8 25.5 23.5 30.2 17.6C24.5 25.4 22.8 32.1 23.2 39.2C23.5 44.8 26.8 49.5 31 51.4C24.9 49.8 21 44.8 21 38.5Z" fill="#EAF6FF" opacity="0.42"/>
+          <path d="M32 32.5C35.8 29 40.8 29.8 41.8 33.4C38.4 34.7 35.6 35.6 32 38C35.5 41.8 34.7 46.8 31.1 47.8C29.8 44.4 28.9 41.6 26.5 38C22.7 41.5 17.7 40.7 16.7 37.1C20.1 35.8 22.9 34.9 26.5 32.5C23 28.7 23.8 23.7 27.4 22.7C28.7 26.1 29.6 28.9 32 32.5Z" fill="#05080F" fill-opacity="0.82"/>
+          <circle cx="29.3" cy="35.3" r="3" fill="#EAF6FF"/>
+        </svg>
+        <span class="brand__name" data-brand-name>AquaClima</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#antes-depois" class="nav-link">Antes e Depois</a>
+        <a href="#processo" class="nav-link">Processo</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--whatsapp btn--sm header-cta js-magnetic"
+          data-wa="geral"
+        >
+          <span class="btn-water" aria-hidden="true">
+            <span class="btn-water__fill">
+              <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+              </svg>
+            </span>
+          </span>
+          <span class="btn-shine" aria-hidden="true"></span>
+          <span class="btn__content">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+            </svg>
+            <span>Orçamento no WhatsApp</span>
+          </span>
+        </a>
+
+        <button
+          id="hamburger-btn"
+          type="button"
+          class="hamburger"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile em tela cheia -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Menu mobile">
+      <a href="#servicos" class="mobile-menu__link">
+        <span>Serviços</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#antes-depois" class="mobile-menu__link">
+        <span>Antes e Depois</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#processo" class="mobile-menu__link">
+        <span>Processo</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#faq" class="mobile-menu__link">
+        <span>FAQ</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </nav>
+
+    <div class="mobile-menu__footer">
+      <a
+        href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--whatsapp btn--lg btn--full"
+        data-wa="geral"
+      >
+        <span class="btn-water" aria-hidden="true">
+          <span class="btn-water__fill">
+            <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+              <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+            </svg>
+          </span>
+        </span>
+        <span class="btn-shine" aria-hidden="true"></span>
+        <span class="btn__content">
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+          </svg>
+          <span>Orçamento no WhatsApp</span>
+        </span>
+      </a>
+      <p class="mobile-menu__city">
+        Atendimento em <span data-city>Grande São Paulo</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Conteúdo principal -->
+  <main id="conteudo-principal">
+    <!-- 5.3 Hero tela cheia com simulação de água em Canvas -->
+    <section id="topo" class="hero" aria-labelledby="hero-title">
+      <canvas id="hero-water-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__vignette" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="eyebrow" data-reveal="fade-up">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          <span>Atendimento em <span data-city>Grande São Paulo</span></span>
+        </div>
+
+        <h1 id="hero-title" class="hero__title js-split-text" data-highlight="impecáveis">
+          Ar limpo. Áreas impecáveis.
+        </h1>
+
+        <p id="hero-subtitle" class="hero__subtitle" data-reveal="fade-up">
+          Limpeza profissional de ar-condicionado e hidrojateamento com equipamento de alta pressão. Atendimento rápido e orçamento sem compromisso.
+        </p>
+
+        <p id="hero-promise" class="hero__promise" data-reveal="fade-up">
+          Sujeira acumulada não precisa ser um problema seu. Nossa equipe resolve com equipamento profissional.
+        </p>
+
+        <div class="hero__actions" data-reveal="fade-up">
+          <a
+            href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp btn--lg js-magnetic"
+            data-wa="geral"
+          >
+            <span class="btn-water" aria-hidden="true">
+              <span class="btn-water__fill">
+                <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                  <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+                </svg>
+              </span>
+            </span>
+            <span class="btn-shine" aria-hidden="true"></span>
+            <span class="btn__content">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+              </svg>
+              <span>Pedir orçamento</span>
+            </span>
+          </a>
+
+          <a href="#servicos" class="btn btn--glass btn--lg js-magnetic">
+            <span class="btn__content">
+              <span>Ver serviços</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <p class="hero__hint" aria-hidden="true">Toque ou clique na água para criar ondas e respingos</p>
+      </div>
+
+      <a href="#servicos" class="scroll-indicator" aria-label="Rolar para os serviços">
+        <svg class="scroll-indicator__mouse" viewBox="0 0 24 38" fill="none" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="21" height="35" rx="10.5" stroke="currentColor" stroke-width="1.8"/>
+          <circle class="scroll-indicator__wheel" cx="12" cy="11" r="2.5" fill="#00C2FF"/>
+        </svg>
+        <span>Explorar</span>
+      </a>
+    </section>
+
+    <!-- 5.4 Faixa Marquee -->
+    <section class="marquee-section" aria-label="Destaques dos serviços">
+      <div class="marquee-wrapper">
+        <div class="marquee-track marquee-track--forward">
+          <div class="marquee-group">
+            <span class="marquee-item">
+              <span>Ar-condicionado</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Higienização</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Hidrojateamento</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Fachadas</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Calçadas</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Garagens</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Economia de energia</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12 2 5 10.1 5 15a7 7 0 0 0 14 0c0-4.9-7-13-7-13Z"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <div class="marquee-track marquee-track--reverse" aria-hidden="true">
+          <div class="marquee-group">
+            <span class="marquee-item">
+              <span>Split • Janela • Cassete • Piso-teto</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Pisos • Quintais • Áreas de serviço • Ralos</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Equipamento de alta pressão</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg>
+            </span>
+            <span class="marquee-item">
+              <span>Orçamento sem compromisso via WhatsApp</span>
+              <svg class="marquee-sep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18"/></svg>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 Serviços (Foco exclusivo: Ar-condicionado e Hidrojateamento) -->
+    <section id="servicos" class="section" aria-labelledby="servicos-titulo">
+      <div class="container">
+        <header class="section__header" data-reveal="fade-up">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Nossos Serviços</span>
+          </span>
+          <h2 id="servicos-titulo" class="section__title">
+            Dois serviços essenciais para <span class="gradient-text gradient-text--animated">renovar seus espaços</span>
+          </h2>
+          <p class="section__subtitle">
+            Sujeira acumulada no aparelho ou no quintal não precisa tomar seu fim de semana. Chegamos com equipamento profissional e resolvemos de ponta a ponta.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <!-- Card 1: Ar-condicionado -->
+          <article class="glass-card service-card animated-border js-spotlight js-tilt js-ripple" data-reveal="fade-up">
+            <div class="service-card__top">
+              <div class="service-icon-box" aria-hidden="true">
+                <!-- Ventoinha animada + linhas de vento -->
+                <svg viewBox="0 0 64 64" fill="none">
+                  <g class="svg-fan-blades">
+                    <path d="M32 32C36 27 42.5 27.5 44 32C39.8 33.8 36.2 35.2 32 32Z" fill="#00C2FF"/>
+                    <path d="M32 32C37 36 36.5 42.5 32 44C30.2 39.8 28.8 36.2 32 32Z" fill="#5EEAD4"/>
+                    <path d="M32 32C28 37 21.5 36.5 20 32C24.2 30.2 27.8 28.8 32 32Z" fill="#00C2FF"/>
+                    <path d="M32 32C27 28 27.5 21.5 32 20C33.8 24.2 35.2 27.8 32 32Z" fill="#5EEAD4"/>
+                  </g>
+                  <circle cx="32" cy="32" r="4" fill="#EAF6FF"/>
+                  <path class="svg-wind-line" d="M44 16H58" stroke="#5EEAD4" stroke-width="2.2" stroke-linecap="round"/>
+                  <path class="svg-wind-line" d="M47 48H60" stroke="#00C2FF" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <span class="service-tag">Climatização</span>
+            </div>
+
+            <div class="service-preview">
+              <img
+                src="assets/img/servico-ar-condicionado.svg"
+                alt="Ilustração de limpeza interna e higienização de aparelho de ar-condicionado"
+                width="560"
+                height="220"
+              >
+            </div>
+
+            <div>
+              <h3 class="service-card__title">Limpeza de Ar-Condicionado</h3>
+              <p class="service-card__desc">
+                Ideal para aparelhos parados há meses ou usados sem manutenção periódica. Cuidamos de toda a desmontagem e higienização sem trabalho para você.
+              </p>
+            </div>
+
+            <ul class="service-list" data-stagger="75">
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Atendimento para modelos split, janela, cassete e piso-teto</span>
+              </li>
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Limpeza interna e externa com proteção ao redor do ambiente</span>
+              </li>
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Higienização completa de filtros, serpentina e bandeja de condensado</span>
+              </li>
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Remoção de poeira acumulada, mau cheiro e melhora na eficiência</span>
+              </li>
+            </ul>
+
+            <div class="service-card__footer">
+              <a
+                href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20limpeza%20de%20ar-condicionado.%20Quantos%20aparelhos%20e%20de%20qual%20tipo%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--full"
+                data-wa="ar-condicionado"
+              >
+                <span class="btn-water" aria-hidden="true">
+                  <span class="btn-water__fill">
+                    <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                      <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+                    </svg>
+                  </span>
+                </span>
+                <span class="btn-shine" aria-hidden="true"></span>
+                <span class="btn__content">
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+                  </svg>
+                  <span>Pedir orçamento</span>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Hidrojateamento -->
+          <article class="glass-card service-card animated-border js-spotlight js-tilt js-ripple" data-reveal="fade-up">
+            <div class="service-card__top">
+              <div class="service-icon-box" aria-hidden="true">
+                <!-- Bico de hidrojato com gotas caindo em loop -->
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M10 38L26 24L31 29L15 43L10 38Z" fill="#8AA0B8"/>
+                  <path d="M26 24L33 18L37 22L30 28L26 24Z" fill="#EAF6FF"/>
+                  <path d="M36 20L54 11M37 22L56 20M35 24L52 31" stroke="#00C2FF" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle class="svg-jet-drop-1" cx="44" cy="34" r="2.2" fill="#5EEAD4"/>
+                  <circle class="svg-jet-drop-2" cx="50" cy="38" r="1.9" fill="#00C2FF"/>
+                  <circle class="svg-jet-drop-3" cx="39" cy="40" r="2" fill="#EAF6FF"/>
+                </svg>
+              </div>
+              <span class="service-tag">Alta Pressão</span>
+            </div>
+
+            <div class="service-preview">
+              <img
+                src="assets/img/servico-hidrojateamento.svg"
+                alt="Ilustração de hidrojateamento com jato de água de alta pressão em piso e fachada"
+                width="560"
+                height="220"
+              >
+            </div>
+
+            <div>
+              <h3 class="service-card__title">Hidrojateamento</h3>
+              <p class="service-card__desc">
+                Para quem tem sujeira incrustada dentro ou fora de casa e não tem tempo nem equipamento adequado para remover limo, manchas e resíduos pesados.
+              </p>
+            </div>
+
+            <ul class="service-list" data-stagger="75">
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Jato de água de alta pressão para sujeira pesada e encrustada</span>
+              </li>
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Limpeza de calçadas, quintais, garagens e fachadas</span>
+              </li>
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Higienização de pisos, áreas de serviço, ralos e cantos difíceis</span>
+              </li>
+              <li class="service-list__item" data-reveal="fade-up">
+                <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                <span>Acabamento uniforme e valorização visual imediata da área</span>
+              </li>
+            </ul>
+
+            <div class="service-card__footer">
+              <a
+                href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20hidrojateamento.%20Qual%20%C3%A9%20a%20%C3%A1rea%20aproximada%3F"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--full"
+                data-wa="hidrojateamento"
+              >
+                <span class="btn-water" aria-hidden="true">
+                  <span class="btn-water__fill">
+                    <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                      <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+                    </svg>
+                  </span>
+                </span>
+                <span class="btn-shine" aria-hidden="true"></span>
+                <span class="btn__content">
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+                  </svg>
+                  <span>Pedir orçamento</span>
+                </span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Chips com exemplos de locais e modelos atendidos -->
+        <div class="chips-block">
+          <p class="chips-block__label">Onde atuamos e o que atendemos</p>
+          <ul class="chips-list" data-stagger="45">
+            <li class="chip" data-reveal="scale-in">Fachadas</li>
+            <li class="chip" data-reveal="scale-in">Calçadas</li>
+            <li class="chip" data-reveal="scale-in">Garagens</li>
+            <li class="chip" data-reveal="scale-in">Quintais</li>
+            <li class="chip" data-reveal="scale-in">Áreas de serviço</li>
+            <li class="chip" data-reveal="scale-in">Pisos externos</li>
+            <li class="chip" data-reveal="scale-in">Ralos</li>
+            <li class="chip" data-reveal="scale-in">Split</li>
+            <li class="chip" data-reveal="scale-in">Janela</li>
+            <li class="chip" data-reveal="scale-in">Cassete</li>
+            <li class="chip" data-reveal="scale-in">Piso-teto</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisor de seção com onda animada -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg class="wave-divider__svg" viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path class="wave-divider__path" d="M0 36 Q 240 6 480 36 T 960 36 T 1440 36 V70 H0 Z" fill="rgba(10, 18, 32, 0.5)"/>
+      </svg>
+    </div>
+
+    <!-- 5.6 Antes e Depois (Slider comparativo com água) -->
+    <section id="antes-depois" class="section" aria-labelledby="antes-depois-titulo">
+      <div class="container">
+        <header class="section__header" data-reveal="blur-in">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Transformação Realista</span>
+          </span>
+          <h2 id="antes-depois-titulo" class="section__title">
+            Veja a diferença entre o <span class="gradient-text gradient-text--animated">antes e o depois</span>
+          </h2>
+          <p class="section__subtitle">
+            Da fuligem e poeira acumulada ao ambiente higienizado com brilho e ar puro. Simulação ilustrativa substituível pelas fotos dos seus serviços.
+          </p>
+        </header>
+
+        <div class="ba-wrapper" data-reveal="scale-in">
+          <div
+            id="ba-slider"
+            class="ba-slider"
+            role="slider"
+            tabindex="0"
+            aria-label="Comparador interativo Antes e Depois"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="50"
+          >
+            <!-- Camada Depois (base) -->
+            <div class="ba-layer ba-layer--after">
+              <img
+                src="assets/img/depois-limpo.svg"
+                alt="Ambiente após limpeza com parede, piso, ralo e ar-condicionado higienizados"
+                width="960"
+                height="600"
+              >
+              <span class="ba-badge ba-badge--after">Depois</span>
+            </div>
+
+            <!-- Camada Antes (recortada por clip-path) -->
+            <div class="ba-layer ba-layer--before">
+              <img
+                src="assets/img/antes-sujo.svg"
+                alt="Ambiente antes da limpeza com manchas na fachada, limo no piso e ar-condicionado empoeirado"
+                width="960"
+                height="600"
+              >
+              <span class="ba-badge ba-badge--before">Antes</span>
+            </div>
+
+            <!-- Onda de água passando durante o arraste -->
+            <div class="ba-water-wash" aria-hidden="true"></div>
+
+            <!-- Linha divisória ondulada + alça -->
+            <div class="ba-divider" aria-hidden="true">
+              <svg class="ba-divider__wave-svg" viewBox="0 0 24 400" preserveAspectRatio="none">
+                <path
+                  d="M12 0 Q 19 25 12 50 T 12 100 T 12 150 T 12 200 T 12 250 T 12 300 T 12 350 T 12 400"
+                  fill="none"
+                  stroke="#00C2FF"
+                  stroke-width="3"
+                />
+              </svg>
+              <div class="ba-handle">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <p class="ba-caption">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            <span>Arraste para comparar</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.7 Processo (4 passos com nível de água) -->
+    <section id="processo" class="section" aria-labelledby="processo-titulo">
+      <div class="container">
+        <header class="section__header" data-reveal="fade-up">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Como Funciona</span>
+          </span>
+          <h2 id="processo-titulo" class="section__title">
+            Simples do primeiro contato à <span class="gradient-text gradient-text--animated">conferência final</span>
+          </h2>
+          <p class="section__subtitle">
+            Sem formulários longos nem burocracia. Você resolve tudo direto pelo WhatsApp em 4 passos objetivos.
+          </p>
+        </header>
+
+        <!-- Barra horizontal mobile preenchida conforme scroll -->
+        <div class="process-mobile-track" aria-hidden="true">
+          <div class="process-mobile-track__rail">
+            <div class="process-mobile-track__fill"></div>
+          </div>
+          <div class="process-mobile-track__nodes">
+            <span class="process-node-pill">1</span>
+            <span class="process-node-pill">2</span>
+            <span class="process-node-pill">3</span>
+            <span class="process-node-pill">4</span>
+          </div>
+        </div>
+
+        <div class="process-timeline">
+          <!-- Trilho vertical no desktop -->
+          <div class="process-rail-vertical" aria-hidden="true">
+            <div class="process-rail-vertical__fill"></div>
+          </div>
+
+          <ol class="process-steps-list">
+            <li class="glass-card process-step js-spotlight" data-reveal="slide-left">
+              <span class="process-step__circle" aria-hidden="true">1</span>
+              <div>
+                <h3 class="process-step__title">Você chama no WhatsApp e conta o que precisa.</h3>
+                <p class="process-step__text">
+                  Informe se precisa limpar ar-condicionado (e quantos aparelhos) ou fazer hidrojateamento na sua área.
+                </p>
+              </div>
+            </li>
+
+            <li class="glass-card process-step js-spotlight" data-reveal="slide-right">
+              <span class="process-step__circle" aria-hidden="true">2</span>
+              <div>
+                <h3 class="process-step__title">Avaliamos as fotos ou a descrição e enviamos o orçamento.</h3>
+                <p class="process-step__text">
+                  Analisamos rapidamente para passar um valor claro, direto e sem compromisso.
+                </p>
+              </div>
+            </li>
+
+            <li class="glass-card process-step js-spotlight" data-reveal="slide-left">
+              <span class="process-step__circle" aria-hidden="true">3</span>
+              <div>
+                <h3 class="process-step__title">Combinamos o melhor dia e horário.</h3>
+                <p class="process-step__text">
+                  Agendamento flexível pensando na sua rotina, com atendimento pontual no horário combinado.
+                </p>
+              </div>
+            </li>
+
+            <li class="glass-card process-step js-spotlight" data-reveal="slide-right">
+              <span class="process-step__circle" aria-hidden="true">4</span>
+              <div>
+                <h3 class="process-step__title">Executamos o serviço e deixamos o local conferido com você.</h3>
+                <p class="process-step__text">
+                  Trabalho cuidadoso com equipamento profissional e conferência final junto ao cliente.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.8 Números (Contadores animados a partir de config.js) -->
+    <section id="numeros" class="section" aria-labelledby="numeros-titulo">
+      <div class="container">
+        <h2 id="numeros-titulo" class="sr-only">Indicadores de atendimento</h2>
+
+        <div class="stats-grid" data-stagger="90">
+          <div class="glass-card stat-card js-spotlight" data-reveal="scale-in">
+            <div class="stat-value gradient-text gradient-text--animated" data-counter data-target="8" data-prefix="+" data-suffix="">+0</div>
+            <p class="stat-label">Anos de experiência</p>
+          </div>
+          <div class="glass-card stat-card js-spotlight" data-reveal="scale-in">
+            <div class="stat-value gradient-text gradient-text--animated" data-counter data-target="1450" data-prefix="+" data-suffix="">+0</div>
+            <p class="stat-label">Atendimentos realizados</p>
+          </div>
+          <div class="glass-card stat-card js-spotlight" data-reveal="scale-in">
+            <div class="stat-value gradient-text gradient-text--animated" data-counter data-target="2300" data-prefix="+" data-suffix="">+0</div>
+            <p class="stat-label">Aparelhos higienizados</p>
+          </div>
+          <div class="glass-card stat-card js-spotlight" data-reveal="scale-in">
+            <div class="stat-value gradient-text gradient-text--animated" data-counter data-target="98" data-prefix="" data-suffix="%">0%</div>
+            <p class="stat-label">Clientes satisfeitos</p>
+          </div>
+        </div>
+
+        <p class="stats-note">* Números ilustrativos de exemplo, editáveis em <code>js/config.js</code> antes da publicação.</p>
+      </div>
+    </section>
+
+    <!-- Divisor de seção -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg class="wave-divider__svg" viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path class="wave-divider__path" d="M0 36 Q 360 66 720 36 T 1440 36 V70 H0 Z" fill="rgba(10, 18, 32, 0.5)"/>
+      </svg>
+    </div>
+
+    <!-- 5.9 Benefícios (Grid bento assimétrico) -->
+    <section id="beneficios" class="section" aria-labelledby="beneficios-titulo">
+      <div class="container">
+        <header class="section__header" data-reveal="fade-up">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Por Que Contratar</span>
+          </span>
+          <h2 id="beneficios-titulo" class="section__title">
+            Mais saúde, economia e <span class="gradient-text gradient-text--animated">menos trabalho para você</span>
+          </h2>
+        </header>
+
+        <div class="bento-grid" data-stagger="70">
+          <article class="glass-card bento-card bento-card--featured js-spotlight js-ripple" data-reveal="fade-up">
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-card__title">Ar limpo e mais saudável</h3>
+              <p class="bento-card__desc">
+                Filtros, serpentina e bandeja livres de poeira e impurezas melhoram a qualidade do ar dentro de casa ou do escritório.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card js-spotlight js-ripple" data-reveal="fade-up">
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-card__title">Menos consumo de energia com o aparelho limpo</h3>
+              <p class="bento-card__desc">
+                Um sistema desobstruído refrigera mais rápido e evita esforço excessivo do compressor.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card js-spotlight js-ripple" data-reveal="fade-up">
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-card__title">Fachada e áreas externas valorizadas</h3>
+              <p class="bento-card__desc">
+                Pisos, calçadas, muros e garagens recuperam o visual limpo sem marcas de limo ou manchas antigas.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card js-spotlight js-ripple" data-reveal="fade-up">
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-card__title">Menos sujeira espalhada pela casa</h3>
+              <p class="bento-card__desc">
+                Eliminando focos de barro na área externa e resíduos nos aparelhos, o ambiente interno permanece mais limpo.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card js-spotlight js-ripple" data-reveal="fade-up">
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-card__title">Atendimento no horário combinado</h3>
+              <p class="bento-card__desc">
+                Respeito ao seu tempo com agendamento objetivo e execução prática no local.
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card bento-card bento-card--featured bento-card--cta js-spotlight js-ripple" data-reveal="fade-up">
+            <div class="bento-card__lead">
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="bento-card__title">Orçamento sem compromisso</h3>
+                <p class="bento-card__desc">
+                  Converse pelo WhatsApp, tire suas dúvidas e receba os valores com transparência antes de fechar.
+                </p>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--whatsapp btn--sm"
+              data-wa="geral"
+            >
+              <span class="btn-water" aria-hidden="true">
+                <span class="btn-water__fill">
+                  <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                    <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+                  </svg>
+                </span>
+              </span>
+              <span class="btn-shine" aria-hidden="true"></span>
+              <span class="btn__content">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+                </svg>
+                <span>Solicitar agora</span>
+              </span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.10 FAQ (Accordion, apenas 1 aberto por vez) -->
+    <section id="faq" class="section" aria-labelledby="faq-titulo">
+      <div class="container">
+        <header class="section__header" data-reveal="fade-up">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Dúvidas Frequentes</span>
+          </span>
+          <h2 id="faq-titulo" class="section__title">
+            Perguntas <span class="gradient-text gradient-text--animated">rápidas e diretas</span>
+          </h2>
+        </header>
+
+        <div class="faq-list" data-stagger="60">
+          <div class="faq-item is-open" data-reveal="fade-up">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span class="faq-question-text">Quanto tempo leva a limpeza de um ar-condicionado?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content faq-answer-text">
+                  Em média, cada aparelho leva entre 45 minutos e 1h30, dependendo do modelo (split, janela, cassete ou piso-teto) e do nível de sujeira acumulada.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span class="faq-question-text">Quanto tempo leva um hidrojateamento?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content faq-answer-text">
+                  Áreas menores como calçadas, garagens ou quintais costumam ser finalizadas entre 1 e 3 horas. Fachadas maiores ou pisos muito encrustados variam conforme a metragem.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span class="faq-question-text">Com que frequência devo limpar o ar-condicionado?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content faq-answer-text">
+                  Para uso residencial comum, recomenda-se higienização completa a cada 6 meses. Em locais com muita poeira ou uso intenso, o ideal é revisar a cada 3 ou 4 meses.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span class="faq-question-text">Preciso estar no local durante o serviço?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content faq-answer-text">
+                  É necessário apenas que alguém responsável receba a equipe no início para liberar o acesso e acompanhe a conferência final quando o trabalho for concluído.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-reveal="fade-up">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span class="faq-question-text">Como funciona o orçamento?</span>
+                <span class="faq-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <path d="M12 5v14M5 12h14"/>
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__content faq-answer-text">
+                  É simples e sem compromisso: você chama no WhatsApp, informa o serviço e envia fotos ou medidas aproximadas. Avaliamos na hora e respondemos com o valor e as opções de horário.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.11 CTA Final com canvas leve e bolhas subindo -->
+    <section id="contato" class="section" aria-labelledby="cta-final-titulo">
+      <div class="container">
+        <div class="cta-final-box" data-reveal="scale-in">
+          <canvas id="cta-water-canvas" class="cta-final__canvas" aria-hidden="true"></canvas>
+          <div id="cta-bubbles" class="cta-bubbles" aria-hidden="true"></div>
+
+          <div class="cta-final__content">
+            <span class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              <span>Atendimento Rápido</span>
+            </span>
+            <h2 id="cta-final-titulo" class="cta-final__title">
+              Sua sujeira tem solução. <span class="gradient-text gradient-text--animated">Peça seu orçamento agora.</span>
+            </h2>
+            <p class="cta-final__desc">
+              Envie uma mensagem rápida no WhatsApp e conte se precisa de limpeza de ar-condicionado ou hidrojateamento.
+            </p>
+            <a
+              href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--whatsapp btn--lg js-magnetic"
+              data-wa="geral"
+            >
+              <span class="btn-water" aria-hidden="true">
+                <span class="btn-water__fill">
+                  <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                    <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+                  </svg>
+                </span>
+              </span>
+              <span class="btn-shine" aria-hidden="true"></span>
+              <span class="btn__content">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+                </svg>
+                <span>Chamar no WhatsApp agora</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5.12 Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#topo" class="brand">
+            <svg class="brand__logo" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ftr-logo-grad" x1="14" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#5EEAD4"/>
+                  <stop offset="55%" stop-color="#00C2FF"/>
+                  <stop offset="100%" stop-color="#0B3B66"/>
+                </linearGradient>
+              </defs>
+              <path d="M32 6C32 6 13 25.4 13 38.5C13 48.9934 21.5066 57.5 32 57.5C42.4934 57.5 51 48.9934 51 38.5C51 25.4 32 6 32 6Z" fill="url(#ftr-logo-grad)"/>
+              <path d="M32 32.5C35.8 29 40.8 29.8 41.8 33.4C38.4 34.7 35.6 35.6 32 38C35.5 41.8 34.7 46.8 31.1 47.8C29.8 44.4 28.9 41.6 26.5 38C22.7 41.5 17.7 40.7 16.7 37.1C20.1 35.8 22.9 34.9 26.5 32.5C23 28.7 23.8 23.7 27.4 22.7C28.7 26.1 29.6 28.9 32 32.5Z" fill="#05080F" fill-opacity="0.82"/>
+              <circle cx="29.3" cy="35.3" r="3" fill="#EAF6FF"/>
+            </svg>
+            <span class="brand__name" data-brand-name>AquaClima</span>
+          </a>
+          <p class="footer-city">
+            Limpeza de ar-condicionado e hidrojateamento • Atendimento em <span data-city>Grande São Paulo</span>
+          </p>
+        </div>
+
+        <div class="footer-actions">
+          <a
+            href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp btn--sm"
+            data-wa="geral"
+          >
+            <span class="btn-water" aria-hidden="true">
+              <span class="btn-water__fill">
+                <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+                  <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+                </svg>
+              </span>
+            </span>
+            <span class="btn-shine" aria-hidden="true"></span>
+            <span class="btn__content">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+              </svg>
+              <span id="footer-phone-text">(11) 94894-7933</span>
+            </span>
+          </a>
+
+          <a href="#topo" class="footer-top-link">
+            <span>Voltar ao topo</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> <span data-brand-name>AquaClima</span>. Todos os direitos reservados.</p>
+        <p>Orçamento sem compromisso direto pelo WhatsApp.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 5.13 Botão flutuante do WhatsApp (desktop/tablet >= 768px) -->
+  <a
+    id="whatsapp-float"
+    href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Quero%20pedir%20um%20or%C3%A7amento."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Falar no WhatsApp"
+    data-wa="flutuante"
+  >
+    <span class="whatsapp-float__tooltip" aria-hidden="true">Fale conosco</span>
+    <svg class="whatsapp-float__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+    </svg>
+  </a>
+
+  <!-- 7. Barra inferior fixa no mobile (< 768px) -->
+  <nav class="mobile-bottom-bar" aria-label="Ações rápidas no celular">
+    <a
+      href="https://wa.me/5511948947933?text=Ol%C3%A1!%20Vi%20o%20site%20da%20AquaClima%20e%20gostaria%20de%20um%20or%C3%A7amento."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn--whatsapp"
+      data-wa="geral"
+    >
+      <span class="btn-water" aria-hidden="true">
+        <span class="btn-water__fill">
+          <svg class="btn-water__wave" viewBox="0 0 240 20" preserveAspectRatio="none">
+            <path d="M0 10 Q 30 0 60 10 T 120 10 T 180 10 T 240 10 V20 H0 Z"/>
+          </svg>
+        </span>
+      </span>
+      <span class="btn-shine" aria-hidden="true"></span>
+      <span class="btn__content">
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2C6.504 2 2 6.473 2 11.964c0 1.989.588 3.927 1.701 5.588L2.591 22l4.573-1.19A10.025 10.025 0 0 0 12.03 22C17.557 22 22 17.527 22 12.036 22 6.473 17.557 2 12.031 2Zm5.839 14.084c-.245.689-1.431 1.318-1.976 1.384-.503.062-1.158.091-1.868-.135-.433-.138-.988-.321-1.696-.625-2.98-1.281-4.925-4.293-5.074-4.492-.149-.199-1.212-1.608-1.212-3.067 0-1.459.764-2.176 1.036-2.473.272-.298.594-.372.792-.372.198 0 .396.002.569.01.183.008.429-.07.671.51.245.59.839 2.043.913 2.192.074.149.124.323.025.522-.099.199-.149.323-.297.497-.149.174-.313.389-.446.522-.149.149-.304.311-.131.609.174.298.771 1.269 1.656 2.055 1.137 1.01 2.096 1.324 2.394 1.473.298.149.471.124.645-.074.173-.199.744-.867.942-1.165.198-.298.396-.248.669-.149.272.099 1.733.816 2.03.965.298.149.496.224.57.348.074.124.074.72-.171 1.409Z"/>
+        </svg>
+        <span>Orçamento</span>
+      </span>
+    </a>
+
+    <a href="#servicos" class="btn btn--glass">
+      <span class="btn__content">
+        <span>Serviços</span>
+      </span>
+    </a>
+  </nav>
+
+  <!-- Scripts carregados com defer em ordem determinística (compatível com file:// sem CORS) -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/water-hero.js"></script>
+  <script defer src="js/effects.js"></script>
+  <script defer src="js/ui.js"></script>
+</body>
+</html>
