@@ -1,0 +1,207 @@
+/* ==========================================================================
+   RESPONSIVE.CSS — Media queries mobile-first (360px a 1920px)
+   ========================================================================== */
+
+/* ---------- Ajustes específicos para telas muito estreitas (360px - 479px) ---------- */
+@media (max-width: 479.98px) {
+  .aurora-blob--3,
+  .aurora-blob--4 {
+    display: none;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .stats-grid {
+    gap: 0.75rem;
+  }
+
+  .stat-card {
+    padding: 1.15rem 0.75rem;
+  }
+
+  .ba-badge {
+    top: 10px;
+    padding: 0.28rem 0.65rem;
+    font-size: 0.68rem;
+  }
+}
+
+/* ---------- Mobile (< 768px): barra inferior fixa e sem botão flutuante ---------- */
+@media (max-width: 767.98px) {
+  .site-footer {
+    padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .hero {
+    flex-direction: column;
+    justify-content: center;
+    padding-top: calc(var(--header-h) + 1.5rem);
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  .scroll-indicator {
+    position: static;
+    transform: none;
+    margin-top: 1.5rem;
+  }
+
+  .whatsapp-float {
+    display: none !important;
+  }
+
+  .mobile-bottom-bar {
+    display: grid;
+  }
+}
+
+/* ---------- Tablet e acima (>= 768px) ---------- */
+@media (min-width: 768px) {
+  .mobile-bottom-bar {
+    display: none;
+  }
+
+  .whatsapp-float {
+    display: inline-flex;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Processo vertical com trilho à esquerda no desktop/tablet */
+  .process-mobile-track {
+    display: none;
+  }
+
+  .process-timeline {
+    padding-left: 3.5rem;
+  }
+
+  .process-steps-list {
+    gap: 1.75rem;
+  }
+
+  .process-rail-vertical {
+    display: block;
+    position: absolute;
+    top: 22px;
+    bottom: 22px;
+    left: 20px;
+    width: 4px;
+    border-radius: 99px;
+    background: rgba(234, 246, 255, 0.12);
+    overflow: hidden;
+  }
+
+  .process-rail-vertical__fill {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, var(--deep) 0%, var(--aqua) 60%, var(--cyan) 100%);
+    transform-origin: top center;
+    transform: scaleY(var(--process-progress, 0));
+    will-change: transform;
+  }
+
+  .process-step {
+    padding: 1.65rem 1.85rem;
+  }
+
+  .process-step__circle {
+    position: absolute;
+    left: -3.5rem;
+    top: 1.5rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  /* Grid bento em 6 colunas no tablet */
+  .bento-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .bento-card:nth-child(1) { grid-column: span 4; }
+  .bento-card:nth-child(2) { grid-column: span 2; }
+  .bento-card:nth-child(3) { grid-column: span 3; }
+  .bento-card:nth-child(4) { grid-column: span 3; }
+  .bento-card:nth-child(5) { grid-column: span 2; }
+  .bento-card:nth-child(6) { grid-column: span 4; }
+
+  .footer-grid {
+    grid-template-columns: 1fr auto;
+  }
+
+  .footer-bottom {
+    padding-right: 84px;
+  }
+}
+
+/* ---------- Desktop (>= 960px): navegação completa no header ---------- */
+@media (min-width: 960px) {
+  .nav-desktop {
+    display: flex;
+  }
+
+  .site-header .header-cta {
+    display: inline-flex;
+  }
+
+  .hamburger,
+  .mobile-menu {
+    display: none;
+  }
+
+  /* Grid bento assimétrico 12 colunas no desktop */
+  .bento-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .bento-card:nth-child(1) { grid-column: span 7; }
+  .bento-card:nth-child(2) { grid-column: span 5; }
+  .bento-card:nth-child(3) { grid-column: span 4; }
+  .bento-card:nth-child(4) { grid-column: span 4; }
+  .bento-card:nth-child(5) { grid-column: span 4; }
+  .bento-card:nth-child(6) {
+    grid-column: span 12;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: 132px;
+  }
+
+  .bento-card--cta .bento-card__lead {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.25rem;
+  }
+
+  .bento-card--cta .btn {
+    align-self: center;
+    flex-shrink: 0;
+  }
+}
+
+/* ---------- Telas ultra-largas (>= 1440px) ---------- */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1260px;
+  }
+}
+
+/* ---------- Dispositivos touch (pointer: coarse) ---------- */
+@media (pointer: coarse) {
+  .custom-cursor {
+    display: none !important;
+  }
+}
