@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="logo-drop-grad" x1="14" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="50%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#0B3B66"/>
+    </linearGradient>
+    <linearGradient id="logo-ring-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00C2FF" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <!-- Halo fluido -->
+  <circle cx="32" cy="34" r="26" stroke="url(#logo-ring-grad)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Gota d'água -->
+  <path d="M32 6C32 6 13 25.4 13 38.5C13 48.9934 21.5066 57.5 32 57.5C42.4934 57.5 51 48.9934 51 38.5C51 25.4 32 6 32 6Z" fill="url(#logo-drop-grad)"/>
+  <!-- Brilho especular da gota -->
+  <path d="M21 38.5C21 31.8 25.5 23.5 30.2 17.6C24.5 25.4 22.8 32.1 23.2 39.2C23.5 44.8 26.8 49.5 31 51.4C24.9 49.8 21 44.8 21 38.5Z" fill="#EAF6FF" opacity="0.45"/>
+  <!-- Ventoinha / vórtice de jato estilizado -->
+  <path d="M32 32.5C35.8 29 40.8 29.8 41.8 33.4C38.4 34.7 35.6 35.6 32 38C35.5 41.8 34.7 46.8 31.1 47.8C29.8 44.4 28.9 41.6 26.5 38C22.7 41.5 17.7 40.7 16.7 37.1C20.1 35.8 22.9 34.9 26.5 32.5C23 28.7 23.8 23.7 27.4 22.7C28.7 26.1 29.6 28.9 32 32.5Z" fill="#05080F" fill-opacity="0.82"/>
+  <circle cx="29.3" cy="35.3" r="3" fill="#EAF6FF"/>
+</svg>
