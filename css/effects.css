@@ -1,0 +1,403 @@
+/* ==========================================================================
+   EFFECTS.CSS — Keyframes, cursor personalizado, reveal, split-text e reduced-motion
+   ========================================================================== */
+
+/* ---------- Cursor personalizado (apenas desktop pointer: fine) ---------- */
+.custom-cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+
+  .custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 300;
+    pointer-events: none;
+    display: block;
+  }
+
+  .custom-cursor__dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--aqua);
+    box-shadow: 0 0 14px var(--aqua);
+    transform: translate3d(-100px, -100px, 0);
+    will-change: transform;
+  }
+
+  .custom-cursor__ring {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(94, 234, 212, 0.72);
+    background: rgba(0, 194, 255, 0.08);
+    backdrop-filter: blur(2px);
+    mix-blend-mode: screen;
+    transform: translate3d(-100px, -100px, 0);
+    transition: width 0.25s var(--ease-fluid), height 0.25s var(--ease-fluid), border-color 0.25s ease, background-color 0.25s ease;
+    will-change: transform, width, height;
+  }
+
+  .custom-cursor.is-hovering .custom-cursor__ring {
+    width: 54px;
+    height: 54px;
+    border-color: var(--aqua);
+    background: rgba(0, 194, 255, 0.16);
+  }
+
+  .custom-cursor.is-hovering .custom-cursor__dot {
+    opacity: 0.45;
+  }
+
+  .custom-cursor.is-hidden {
+    opacity: 0;
+  }
+}
+
+/* ---------- Ripple em botões e cards clicáveis ---------- */
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  background: radial-gradient(circle, rgba(234, 246, 255, 0.55) 0%, rgba(0, 194, 255, 0.22) 60%, transparent 100%);
+  pointer-events: none;
+  z-index: 3;
+  animation: rippleExpand 0.65s var(--ease-fluid) forwards;
+}
+
+@keyframes rippleExpand {
+  to {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* ---------- Keyframes globais (apenas transform e opacity sempre que possível) ---------- */
+@keyframes auroraFloatA {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(4%, 6%, 0) scale(1.08); }
+}
+
+@keyframes auroraFloatB {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-5%, -4%, 0) scale(1.06); }
+}
+
+.aurora-blob--1 { animation: auroraFloatA 16s ease-in-out infinite; }
+.aurora-blob--2 { animation: auroraFloatB 19s ease-in-out infinite; }
+.aurora-blob--3 { animation: auroraFloatA 22s ease-in-out infinite reverse; }
+.aurora-blob--4 { animation: auroraFloatB 17s ease-in-out infinite; }
+
+/* Gradiente animado em textos de destaque */
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.gradient-text--animated {
+  animation: gradientShift 7s ease infinite;
+}
+
+/* Borda gradiente animada nos cards */
+.animated-border::after {
+  animation: gradientShift 8s ease infinite;
+}
+
+/* Loader: gota caindo + água subindo */
+@keyframes dropFall {
+  0% { transform: translate3d(0, -140px, 0) scale(0.8); opacity: 0; }
+  30% { opacity: 1; }
+  75% { transform: translate3d(0, 12px, 0) scale(1.05); opacity: 1; }
+  100% { transform: translate3d(0, 48px, 0) scale(0.7); opacity: 0; }
+}
+
+@keyframes waterRiseLoader {
+  0% { transform: translate3d(0, 105%, 0); }
+  40% { transform: translate3d(0, 105%, 0); }
+  100% { transform: translate3d(0, -4%, 0); }
+}
+
+@keyframes waveSlideX {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.page-loader.is-playing .loader-drop {
+  animation: dropFall 0.65s var(--ease-fluid) forwards;
+}
+
+.page-loader.is-playing .loader-water {
+  animation: waterRiseLoader 1.15s var(--ease-fluid) forwards;
+}
+
+.page-loader.is-playing .loader-water__crest {
+  animation: waveSlideX 1.2s linear infinite;
+}
+
+/* Onda do botão WhatsApp e brilho diagonal */
+.btn--whatsapp:hover .btn-water__wave,
+.btn--whatsapp:focus-visible .btn-water__wave {
+  animation: waveSlideX 2.1s linear infinite;
+}
+
+@keyframes whatsIconWobble {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(-12deg) scale(1.08); }
+  65% { transform: rotate(10deg) scale(1.06); }
+}
+
+.btn--whatsapp:hover .btn__icon {
+  animation: whatsIconWobble 0.65s var(--ease-fluid);
+}
+
+@keyframes btnShine {
+  0%, 72% { transform: skewX(-22deg) translate3d(-160%, 0, 0); }
+  100% { transform: skewX(-22deg) translate3d(380%, 0, 0); }
+}
+
+.btn--whatsapp .btn-shine {
+  animation: btnShine 4.5s ease-in-out infinite;
+}
+
+/* Pulso do botão flutuante WhatsApp */
+@keyframes whatsappPulse {
+  0% { transform: scale(1); opacity: 0.72; }
+  100% { transform: scale(1.75); opacity: 0; }
+}
+
+.whatsapp-float.is-visible::before {
+  animation: whatsappPulse 2.6s var(--ease-fluid) infinite;
+}
+
+.whatsapp-float.is-visible::after {
+  animation: whatsappPulse 2.6s var(--ease-fluid) 1.3s infinite;
+}
+
+/* Indicador do mouse no Hero */
+@keyframes mouseWheel {
+  0% { transform: translate3d(0, 0, 0); opacity: 1; }
+  75% { transform: translate3d(0, 10px, 0); opacity: 0; }
+  100% { transform: translate3d(0, 0, 0); opacity: 0; }
+}
+
+.scroll-indicator__wheel {
+  animation: mouseWheel 1.8s var(--ease-fluid) infinite;
+}
+
+/* Marquee infinito e pausa no hover */
+@keyframes marqueeLeft {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes marqueeRight {
+  0% { transform: translate3d(-50%, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.marquee-track--forward {
+  animation: marqueeLeft 28s linear infinite;
+}
+
+.marquee-track--reverse {
+  animation: marqueeRight 34s linear infinite;
+}
+
+.marquee-section:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Ícones animados dos serviços */
+@keyframes fanSpin {
+  to { transform: rotate(360deg); }
+}
+
+.svg-fan-blades {
+  transform-origin: 32px 32px;
+  animation: fanSpin 5.5s linear infinite;
+}
+
+@keyframes windDash {
+  0% { stroke-dashoffset: 24; opacity: 0.25; }
+  50% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0.25; }
+}
+
+.svg-wind-line {
+  stroke-dasharray: 12 12;
+  animation: windDash 2s linear infinite;
+}
+
+@keyframes jetDropFall {
+  0% { transform: translate3d(0, -4px, 0); opacity: 0; }
+  35% { opacity: 1; }
+  100% { transform: translate3d(8px, 12px, 0); opacity: 0; }
+}
+
+.svg-jet-drop-1 { animation: jetDropFall 1.3s ease-in infinite; }
+.svg-jet-drop-2 { animation: jetDropFall 1.3s ease-in 0.45s infinite; }
+.svg-jet-drop-3 { animation: jetDropFall 1.3s ease-in 0.85s infinite; }
+
+@keyframes iconFloat {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -4px, 0); }
+}
+
+.bento-card__icon svg {
+  animation: iconFloat 4s ease-in-out infinite;
+}
+
+/* Divisores de seção com onda morphing */
+@keyframes dividerWaveDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scaleY(1); }
+  50% { transform: translate3d(-2%, 2px, 0) scaleY(1.12); }
+}
+
+.wave-divider__path {
+  transform-origin: center;
+  animation: dividerWaveDrift 7s ease-in-out infinite;
+}
+
+/* Bolhas subindo no CTA final */
+@keyframes bubbleRise {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  50% {
+    transform: translate3d(var(--sway, 16px), -190px, 0) scale(1);
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(calc(var(--sway, 16px) * -0.7), -390px, 0) scale(1.12);
+    opacity: 0;
+  }
+}
+
+.cta-bubble {
+  animation: bubbleRise var(--dur, 7s) ease-in-out var(--delay, 0s) infinite;
+}
+
+/* ---------- Texto com split por palavra/letra ---------- */
+.split-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.split-char {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 26px, 0) rotateX(24deg);
+  transition:
+    opacity 0.55s var(--ease-fluid),
+    transform 0.65s var(--ease-fluid);
+  transition-delay: calc(var(--char-index, 0) * 24ms);
+}
+
+.is-split-ready .split-char {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) rotateX(0deg);
+}
+
+/* Manter gradiente visível nos caracteres do trecho destacado */
+.gradient-text .split-char {
+  background: inherit;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Sistema de Reveal ao rolar ---------- */
+[data-reveal] {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition:
+    opacity 0.7s var(--ease-fluid),
+    transform 0.75s var(--ease-fluid),
+    filter 0.7s var(--ease-fluid);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal="fade-up"] { transform: translate3d(0, 28px, 0); }
+[data-reveal="blur-in"] { transform: translate3d(0, 18px, 0); filter: blur(8px); }
+[data-reveal="scale-in"] { transform: scale(0.94); }
+[data-reveal="slide-left"] { transform: translate3d(-28px, 0, 0); }
+[data-reveal="slide-right"] { transform: translate3d(28px, 0, 0); }
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: blur(0);
+}
+
+/* Check animado na lista dos serviços */
+.check-svg path {
+  stroke-dasharray: 28;
+  stroke-dashoffset: 28;
+  transition: stroke-dashoffset 0.55s var(--ease-fluid);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.is-revealed .check-svg path {
+  stroke-dashoffset: 0;
+}
+
+/* ---------- Acessibilidade: prefers-reduced-motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .aurora-blob,
+  .gradient-text--animated,
+  .animated-border::after,
+  .btn--whatsapp .btn-shine,
+  .whatsapp-float.is-visible::before,
+  .whatsapp-float.is-visible::after,
+  .scroll-indicator__wheel,
+  .marquee-track,
+  .svg-fan-blades,
+  .svg-wind-line,
+  .svg-jet-drop-1,
+  .svg-jet-drop-2,
+  .svg-jet-drop-3,
+  .bento-card__icon svg,
+  .wave-divider__path,
+  .cta-bubble {
+    animation: none !important;
+  }
+
+  [data-reveal],
+  .split-char {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+  }
+
+  .check-svg path {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .page-loader {
+    display: none !important;
+  }
+}
