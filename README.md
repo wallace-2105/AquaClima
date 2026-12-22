@@ -1,6 +1,6 @@
 # AquaClima — Landing Page Institucional
 
-Landing page estática 100% front-end (HTML5, CSS3 e JavaScript ES2020+ puro, sem frameworks e sem etapa de build) focada na captação de orçamentos pelo WhatsApp para **limpeza de ar-condicionado** e **hidrojateamento de alta pressão**.
+Landing page estática 100% front-end (HTML5, CSS3 e JavaScript ES2020+ puro, sem frameworks e sem etapa de build) focada na captação de orçamentos pelo WhatsApp para **limpeza e higienização de ar-condicionado, hidromassagem e ofurô**.
 
 ---
 
@@ -21,7 +21,7 @@ Abra o arquivo [`js/config.js`](js/config.js) e altere os campos do objeto `CONF
 - **`slogan` / `palavraDestaqueHero`**: título principal do hero e a palavra destacada com gradiente animado.
 - **`whatsappNumero`**: telefone no formato internacional sem espaços ou traços (`55` + `DDD` + `número`, ex.: `"5511948947933"`).
 - **`cidadeAtendimento`**: região exibida no hero, menu mobile e rodapé (ex.: `"Grande São Paulo"`).
-- **`mensagens`**: textos pré-preenchidos enviados ao clicar em cada botão (`geral`, `ar-condicionado`, `hidrojateamento`, `flutuante`).
+- **`mensagens`**: textos pré-preenchidos enviados ao clicar em cada botão (`geral`, `ar-condicionado`, `hidromassagem`, `flutuante`).
 - **`estatisticas`**: números e rótulos exibidos na seção de contadores.
 - **`faq`**: perguntas e respostas do accordion.
 
@@ -52,7 +52,7 @@ Atualmente o comparador usa ilustrações vetoriais em [`assets/img/antes-sujo.s
 
 1. Salve as duas fotos (preferencialmente na mesma proporção `16:10`, ex.: `1280x800`, formato `.webp` ou `.jpg`) na pasta `assets/img/`.
 2. Em [`index.html`](index.html), localize a seção `#antes-depois` e atualize os atributos `src` e `alt` das duas tags `<img>` dentro de `.ba-layer--after` e `.ba-layer--before`.
-3. Opcionalmente, substitua também as ilustrações [`assets/img/servico-ar-condicionado.svg`](assets/img/servico-ar-condicionado.svg) e [`assets/img/servico-hidrojateamento.svg`](assets/img/servico-hidrojateamento.svg) dentro da seção `#servicos`.
+3. Opcionalmente, substitua também as ilustrações [`assets/img/servico-ar-condicionado.svg`](assets/img/servico-ar-condicionado.svg) e [`assets/img/servico-hidromassagem.svg`](assets/img/servico-hidromassagem.svg) dentro da seção `#servicos`.
 
 ---
 
@@ -60,7 +60,7 @@ Atualmente o comparador usa ilustrações vetoriais em [`assets/img/antes-sujo.s
 
 1. **Marca provisória:** utilizado o nome `"AquaClima"` conforme instrução, centralizado para substituição rápida.
 2. **Área de atendimento:** definida como `"Grande São Paulo"` como valor inicial editável.
-3. **Estatísticas de exemplo:** os valores dos contadores (`+8` anos de experiência, `+1.450` atendimentos, `+2.300` aparelhos higienizados, `98%` clientes satisfeitos) são **exemplos fictícios** colocados apenas para demonstração visual e devem ser substituídos pelos números reais da empresa antes de publicar.
+3. **Estatísticas de exemplo:** os valores dos contadores (`+8` anos de experiência, `+1.450` atendimentos, `+2.300` aparelhos e banheiras limpas, `98%` clientes que voltam a chamar) são **exemplos fictícios** colocados apenas para demonstração visual e devem ser substituídos pelos números reais da empresa antes de publicar.
 4. **Respostas do FAQ:** prazos e frequências informados no FAQ são estimativas genéricas comuns de mercado e devem ser validados com a equipe técnica antes de ir ao ar.
 5. **Sem dados institucionais não fornecidos:** não foram adicionados endereço físico, CNPJ, certificações, prêmios ou depoimentos falsos.
 6. **Contraste WCAG AA nos botões WhatsApp:** sobre o verde `#25D366`, foi usada tipografia escura (`#031A0C`) para garantir alto contraste acessível em vez de branco sobre verde claro.
