@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" fill="none" role="img" aria-label="Ilustração esquemática de limpeza e higienização de hidromassagem e ofurô">
+  <defs>
+    <linearGradient id="spa-card-bg" x1="0" y1="0" x2="560" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="100%" stop-color="#0B223C"/>
+    </linearGradient>
+    <linearGradient id="spa-shell" x1="110" y1="86" x2="450" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF6FF"/>
+      <stop offset="100%" stop-color="#B5DCF7"/>
+    </linearGradient>
+    <linearGradient id="spa-water" x1="140" y1="92" x2="420" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="560" height="220" rx="16" fill="url(#spa-card-bg)"/>
+
+  <!-- Grade técnica sutil -->
+  <g stroke="#5EEAD4" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="55" x2="560" y2="55"/>
+    <line x1="0" y1="110" x2="560" y2="110"/>
+    <line x1="0" y1="165" x2="560" y2="165"/>
+    <line x1="140" y1="0" x2="140" y2="220"/>
+    <line x1="280" y1="0" x2="280" y2="220"/>
+    <line x1="420" y1="0" x2="420" y2="220"/>
+  </g>
+
+  <!-- Borda superior da banheira / ofurô -->
+  <rect x="112" y="88" width="336" height="20" rx="10" fill="url(#spa-shell)"/>
+  <!-- Água limpa higienizada -->
+  <ellipse cx="280" cy="98" rx="146" ry="12" fill="url(#spa-water)"/>
+  <!-- Cuba da hidromassagem -->
+  <path d="M124 108 H436 L418 164 C412 178 398 186 382 186 H178 C162 186 148 178 142 164 Z" fill="#0E2947" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Bicos de hidromassagem e filtro limpo -->
+  <circle cx="176" cy="138" r="8" fill="#071324" stroke="#00C2FF" stroke-width="2"/>
+  <circle cx="176" cy="138" r="3" fill="#5EEAD4"/>
+  <circle cx="384" cy="138" r="8" fill="#071324" stroke="#00C2FF" stroke-width="2"/>
+  <circle cx="384" cy="138" r="3" fill="#5EEAD4"/>
+
+  <!-- Cartucho do filtro limpo em destaque à direita -->
+  <g transform="translate(466, 76)">
+    <rect x="0" y="0" width="44" height="68" rx="8" fill="#0C2038" stroke="#5EEAD4" stroke-width="1.5"/>
+    <line x1="10" y1="14" x2="10" y2="54" stroke="#00C2FF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="18" y1="14" x2="18" y2="54" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="26" y1="14" x2="26" y2="54" stroke="#00C2FF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="34" y1="14" x2="34" y2="54" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bolhas e brilho de higienização -->
+  <circle cx="215" cy="70" r="5" stroke="#5EEAD4" stroke-width="1.8" fill="rgba(94, 234, 212, 0.15)"/>
+  <circle cx="255" cy="54" r="7" stroke="#00C2FF" stroke-width="1.8" fill="rgba(0, 194, 255, 0.15)"/>
+  <circle cx="315" cy="64" r="6" stroke="#EAF6FF" stroke-width="1.6" fill="rgba(234, 246, 255, 0.14)"/>
+  <circle cx="352" cy="48" r="4.5" stroke="#5EEAD4" stroke-width="1.6" fill="rgba(94, 234, 212, 0.14)"/>
+
+  <!-- Estrelas de brilho e frescor -->
+  <path d="M90 52 L93 60 L101 63 L93 66 L90 74 L87 66 L79 63 L87 60 Z" fill="#5EEAD4"/>
+  <path d="M280 28 L283 36 L291 39 L283 42 L280 50 L277 42 L269 39 L277 36 Z" fill="#00C2FF"/>
+  <path d="M482 40 L485 47 L492 50 L485 53 L482 60 L479 53 L472 50 L479 47 Z" fill="#EAF6FF" opacity="0.85"/>
+</svg>
