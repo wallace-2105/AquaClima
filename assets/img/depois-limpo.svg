@@ -1,112 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none" role="img" aria-label="Ilustração de parede, piso e ar-condicionado limpos e higienizados com brilho aqua após o serviço">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none" role="img" aria-label="Ilustração de ambiente após higienização com ar-condicionado limpo e hidromassagem com água cristalina e filtro limpo">
   <defs>
-    <!-- Parede limpa em azul-noite iluminado -->
-    <linearGradient id="clean-wall" x1="0" y1="0" x2="960" y2="410" gradientUnits="userSpaceOnUse">
+    <linearGradient id="clean-wall-spa" x1="0" y1="0" x2="960" y2="395" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B182B"/>
       <stop offset="50%" stop-color="#11243E"/>
       <stop offset="100%" stop-color="#091526"/>
     </linearGradient>
-    <!-- Piso externo limpo e brilhante -->
-    <linearGradient id="clean-floor" x1="0" y1="410" x2="0" y2="600" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F2540"/>
+    <linearGradient id="clean-deck" x1="0" y1="395" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E233D"/>
       <stop offset="100%" stop-color="#081220"/>
     </linearGradient>
-    <!-- Reflexo aqua no ambiente -->
-    <radialGradient id="aqua-glow-top" cx="50%" cy="28%" r="55%">
-      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.32"/>
-      <stop offset="60%" stop-color="#5EEAD4" stop-opacity="0.1"/>
+    <radialGradient id="clean-spa-glow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.3"/>
+      <stop offset="65%" stop-color="#5EEAD4" stop-opacity="0.1"/>
       <stop offset="100%" stop-color="#00C2FF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="aqua-glow-floor" cx="50%" cy="55%" r="55%">
-      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.28"/>
-      <stop offset="70%" stop-color="#00C2FF" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#00C2FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ac-shell-clean" x1="0" y1="0" x2="410" y2="126" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ac-clean-shell" x1="0" y1="0" x2="410" y2="118" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#EAF6FF"/>
       <stop offset="55%" stop-color="#D2ECFF"/>
       <stop offset="100%" stop-color="#B5DCF7"/>
     </linearGradient>
-    <linearGradient id="airflow-grad" x1="0" y1="0" x2="0" y2="140" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.65"/>
+    <linearGradient id="tub-clean-water" x1="180" y1="320" x2="780" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C2FF"/>
+      <stop offset="50%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#00C2FF"/>
+    </linearGradient>
+    <linearGradient id="ac-clean-air" x1="0" y1="0" x2="0" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00C2FF" stop-opacity="0.68"/>
       <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <!-- Parede limpa -->
-  <rect width="960" height="410" fill="url(#clean-wall)"/>
-  <rect width="960" height="410" fill="url(#aqua-glow-top)"/>
-
-  <!-- Rejuntes da fachada limpos e precisos -->
+  <rect width="960" height="395" fill="url(#clean-wall-spa)"/>
+  <rect width="960" height="395" fill="url(#clean-spa-glow)"/>
   <g stroke="#5EEAD4" stroke-width="1.5" opacity="0.22">
     <line x1="0" y1="100" x2="960" y2="100"/>
     <line x1="0" y1="205" x2="960" y2="205"/>
-    <line x1="0" y1="310" x2="960" y2="310"/>
-    <line x1="190" y1="0" x2="190" y2="410"/>
-    <line x1="480" y1="0" x2="480" y2="410"/>
-    <line x1="770" y1="0" x2="770" y2="410"/>
+    <line x1="0" y1="305" x2="960" y2="305"/>
+    <line x1="200" y1="0" x2="200" y2="395"/>
+    <line x1="480" y1="0" x2="480" y2="395"/>
+    <line x1="760" y1="0" x2="760" y2="395"/>
   </g>
 
-  <!-- Rodapé limpo -->
-  <rect x="0" y="388" width="960" height="22" fill="#0D223C"/>
-  <rect x="0" y="405" width="960" height="4" fill="#00C2FF" opacity="0.45"/>
-
-  <!-- Piso limpo com brilho aqua -->
-  <rect x="0" y="410" width="960" height="190" fill="url(#clean-floor)"/>
-  <rect x="0" y="410" width="960" height="190" fill="url(#aqua-glow-floor)"/>
-
-  <!-- Linhas em perspectiva do piso impecável -->
-  <g stroke="#5EEAD4" stroke-width="2" opacity="0.32">
+  <!-- Deck limpo ao redor da hidromassagem -->
+  <rect x="0" y="395" width="960" height="205" fill="url(#clean-deck)"/>
+  <g stroke="#5EEAD4" stroke-width="2" opacity="0.28">
     <line x1="0" y1="455" x2="960" y2="455"/>
-    <line x1="0" y1="515" x2="960" y2="515"/>
-    <line x1="0" y1="585" x2="960" y2="585"/>
-    <line x1="210" y1="410" x2="70" y2="600"/>
-    <line x1="390" y1="410" x2="320" y2="600"/>
-    <line x1="570" y1="410" x2="640" y2="600"/>
-    <line x1="750" y1="410" x2="890" y2="600"/>
+    <line x1="0" y1="530" x2="960" y2="530"/>
   </g>
 
-  <!-- Ralo desobstruído e limpo -->
-  <rect x="740" y="468" width="96" height="44" rx="6" fill="#071526" stroke="#00C2FF" stroke-width="2" stroke-opacity="0.75"/>
-  <g stroke="#5EEAD4" stroke-width="3.5" stroke-linecap="round">
-    <line x1="754" y1="474" x2="754" y2="506"/>
-    <line x1="771" y1="474" x2="771" y2="506"/>
-    <line x1="788" y1="474" x2="788" y2="506"/>
-    <line x1="805" y1="474" x2="805" y2="506"/>
-    <line x1="822" y1="474" x2="822" y2="506"/>
-  </g>
-
-  <!-- Aparelho de ar-condicionado split impecável -->
-  <g transform="translate(275, 102)">
-    <!-- Sombra suave -->
-    <rect x="10" y="16" width="410" height="128" rx="18" fill="#030812" opacity="0.55"/>
-    <!-- Carcaça limpa e brilhante -->
-    <rect x="0" y="0" width="410" height="126" rx="18" fill="url(#ac-shell-clean)" stroke="#5EEAD4" stroke-width="2"/>
-    <!-- Painel frontal com reflexo -->
-    <rect x="14" y="14" width="382" height="58" rx="10" fill="#F4FAFF"/>
-    <path d="M24 22 H160 L120 62 H24 Z" fill="#FFFFFF" opacity="0.55"/>
-    <!-- LED indicador de funcionamento -->
-    <circle cx="366" cy="43" r="5" fill="#00C2FF"/>
-    <circle cx="366" cy="43" r="9" fill="#00C2FF" opacity="0.3"/>
-    <!-- Saída de ar limpa -->
-    <rect x="24" y="84" width="362" height="28" rx="6" fill="#0B223C"/>
-    <line x1="34" y1="98" x2="376" y2="98" stroke="#00C2FF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Ar-condicionado split limpo e cheiroso -->
+  <g transform="translate(275, 58)">
+    <rect x="10" y="16" width="410" height="120" rx="18" fill="#030812" opacity="0.55"/>
+    <rect x="0" y="0" width="410" height="118" rx="18" fill="url(#ac-clean-shell)" stroke="#5EEAD4" stroke-width="2"/>
+    <rect x="14" y="14" width="382" height="52" rx="10" fill="#F4FAFF"/>
+    <path d="M24 22 H160 L120 58 H24 Z" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="366" cy="40" r="5" fill="#00C2FF"/>
+    <circle cx="366" cy="40" r="9" fill="#00C2FF" opacity="0.28"/>
+    <rect x="24" y="78" width="362" height="26" rx="6" fill="#0B223C"/>
+    <line x1="34" y1="91" x2="376" y2="91" stroke="#00C2FF" stroke-width="3" stroke-linecap="round"/>
 
     <!-- Fluxo de ar puro e fresco -->
-    <g stroke="url(#airflow-grad)" stroke-width="3.5" stroke-linecap="round" fill="none">
-      <path d="M85 128 C78 170 60 205 42 245"/>
-      <path d="M148 128 C144 175 135 215 125 260"/>
-      <path d="M205 128 C205 180 205 220 205 268"/>
-      <path d="M262 128 C266 175 275 215 285 260"/>
-      <path d="M325 128 C332 170 350 205 368 245"/>
+    <g stroke="url(#ac-clean-air)" stroke-width="3.2" stroke-linecap="round" fill="none">
+      <path d="M90 120 C82 152 68 180 54 210"/>
+      <path d="M150 120 C145 156 138 185 130 218"/>
+      <path d="M205 120 C205 158 205 188 205 222"/>
+      <path d="M260 120 C265 156 272 185 280 218"/>
+      <path d="M320 120 C328 152 342 180 356 210"/>
     </g>
   </g>
 
-  <!-- Estrelas de brilho e gotas de frescor -->
+  <!-- Banheira de hidromassagem / ofurô higienizada -->
+  <g transform="translate(175, 290)">
+    <rect x="10" y="18" width="610" height="240" rx="28" fill="#030812" opacity="0.55"/>
+    <path d="M24 62 H586 L556 232 C548 248 532 256 512 256 H98 C78 256 62 248 54 232 Z" fill="#0E2845" stroke="#5EEAD4" stroke-width="2" stroke-opacity="0.7"/>
+    <!-- Borda limpa e brilhante -->
+    <rect x="0" y="34" width="610" height="32" rx="16" fill="#EAF6FF" stroke="#5EEAD4" stroke-width="2"/>
+    <!-- Água cristalina aqua -->
+    <ellipse cx="305" cy="48" rx="270" ry="22" fill="url(#tub-clean-water)" opacity="0.88"/>
+    <ellipse cx="305" cy="48" rx="225" ry="12" fill="none" stroke="#EAF6FF" stroke-width="1.8" opacity="0.55"/>
+    <!-- Bolhas suaves -->
+    <circle cx="205" cy="45" r="4.5" fill="#EAF6FF" opacity="0.75"/>
+    <circle cx="242" cy="42" r="3" fill="#EAF6FF" opacity="0.7"/>
+    <circle cx="370" cy="46" r="4" fill="#EAF6FF" opacity="0.75"/>
+    <circle cx="408" cy="43" r="3" fill="#EAF6FF" opacity="0.65"/>
+    <!-- Filtro limpo -->
+    <rect x="262" y="128" width="86" height="44" rx="8" fill="#071526" stroke="#00C2FF" stroke-width="2"/>
+    <g stroke="#5EEAD4" stroke-width="3.5" stroke-linecap="round">
+      <line x1="278" y1="135" x2="278" y2="165"/>
+      <line x1="296" y1="135" x2="296" y2="165"/>
+      <line x1="314" y1="135" x2="314" y2="165"/>
+      <line x1="332" y1="135" x2="332" y2="165"/>
+    </g>
+    <!-- Bicos de hidromassagem brilhantes -->
+    <circle cx="148" cy="148" r="14" fill="#071526" stroke="#5EEAD4" stroke-width="2.5"/>
+    <circle cx="148" cy="148" r="5" fill="#00C2FF"/>
+    <circle cx="462" cy="148" r="14" fill="#071526" stroke="#5EEAD4" stroke-width="2.5"/>
+    <circle cx="462" cy="148" r="5" fill="#00C2FF"/>
+  </g>
+
+  <!-- Estrelas de frescor e higienização -->
   <g fill="#5EEAD4">
-    <path d="M250 92 L254 102 L264 106 L254 110 L250 120 L246 110 L236 106 L246 102 Z"/>
-    <path d="M708 118 L711 126 L719 129 L711 132 L708 140 L705 132 L697 129 L705 126 Z" fill="#00C2FF"/>
-    <path d="M490 475 L494 485 L504 489 L494 493 L490 503 L486 493 L476 489 L486 485 Z"/>
-    <path d="M190 488 L193 495 L200 498 L193 501 L190 508 L187 501 L180 498 L187 495 Z" fill="#EAF6FF" opacity="0.85"/>
+    <path d="M245 78 L249 88 L259 92 L249 96 L245 106 L241 96 L231 92 L241 88 Z"/>
+    <path d="M715 98 L718 106 L726 109 L718 112 L715 120 L712 112 L704 109 L712 106 Z" fill="#00C2FF"/>
+    <path d="M138 308 L142 318 L152 322 L142 326 L138 336 L134 326 L124 322 L134 318 Z"/>
+    <path d="M820 322 L823 330 L831 333 L823 336 L820 344 L817 336 L809 333 L817 330 Z" fill="#EAF6FF" opacity="0.9"/>
   </g>
 </svg>
