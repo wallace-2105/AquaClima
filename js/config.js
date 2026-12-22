@@ -13,12 +13,12 @@
   const CONFIG = {
     // Identidade principal da empresa
     nomeMarca: NOME_MARCA,
-    slogan: 'Ar limpo. Áreas impecáveis.',
-    palavraDestaqueHero: 'impecáveis',
+    slogan: 'Ar limpo. Banho impecável.',
+    palavraDestaqueHero: 'impecável',
     subtituloHero:
-      'Limpeza profissional de ar-condicionado e hidrojateamento com equipamento de alta pressão. Atendimento rápido e orçamento sem compromisso.',
+      'Limpeza e higienização de ar-condicionado, hidromassagem e ofurô. Deixamos tudo limpo, cheiroso e pronto para você aproveitar sem trabalho.',
     mensagemCentral:
-      'Sujeira acumulada não precisa ser um problema seu. Nossa equipe resolve com equipamento profissional.',
+      'Você não precisa se preocupar com filtros, escoamento ou produtos. Nossa equipe higieniza e deixa tudo cheiroso e pronto para uso.',
 
     // Contato WhatsApp (formato internacional: 55 + DDD + número, apenas dígitos)
     whatsappNumero: '5511948947933',
@@ -30,9 +30,9 @@
     mensagens: {
       geral: `Olá! Vi o site da ${NOME_MARCA} e gostaria de um orçamento.`,
       'ar-condicionado':
-        'Olá! Gostaria de um orçamento para limpeza de ar-condicionado. Quantos aparelhos e de qual tipo?',
-      hidrojateamento:
-        'Olá! Gostaria de um orçamento para hidrojateamento. Qual é a área aproximada?',
+        'Olá! Gostaria de um orçamento para limpeza e higienização de ar-condicionado. Quantos aparelhos e de qual tipo?',
+      hidromassagem:
+        'Olá! Gostaria de um orçamento para limpeza e higienização de hidromassagem ou ofurô. Qual é o modelo?',
       flutuante: 'Olá! Quero pedir um orçamento.'
     },
 
@@ -54,13 +54,13 @@
         valor: 2300,
         prefixo: '+',
         sufixo: '',
-        label: 'Aparelhos higienizados'
+        label: 'Aparelhos e banheiras limpas'
       },
       {
         valor: 98,
         prefixo: '',
         sufixo: '%',
-        label: 'Clientes satisfeitos'
+        label: 'Clientes que voltam a chamar'
       }
     ],
 
@@ -72,31 +72,31 @@
           'Em média, cada aparelho leva entre 45 minutos e 1h30, dependendo do modelo (split, janela, cassete ou piso-teto) e do nível de sujeira acumulada.'
       },
       {
-        pergunta: 'Quanto tempo leva um hidrojateamento?',
+        pergunta: 'Como é feita a limpeza da hidromassagem ou do ofurô?',
         resposta:
-          'Áreas menores como calçadas, garagens ou quintais costumam ser finalizadas entre 1 e 3 horas. Fachadas maiores ou pisos muito encrustados variam conforme a metragem.'
+          'Fazemos a retirada completa da água usada, limpeza da cuba e dos bicos, lavagem do filtro e aplicação do produto higienizador, deixando tudo limpo e cheiroso.'
       },
       {
-        pergunta: 'Com que frequência devo limpar o ar-condicionado?',
+        pergunta: 'Quanto tempo leva para higienizar uma hidromassagem ou ofurô?',
         resposta:
-          'Para uso residencial comum, recomenda-se higienização completa a cada 6 meses. Em locais com muita poeira ou uso intenso, o ideal é revisar a cada 3 ou 4 meses.'
+          'O atendimento costuma levar entre 1h e 2h30, dependendo do tamanho da banheira ou ofurô e do tempo de escoamento da água.'
       },
       {
-        pergunta: 'Preciso estar no local durante o serviço?',
+        pergunta: 'Com que frequência devo fazer a higienização?',
         resposta:
-          'É necessário apenas que alguém responsável receba a equipe no início para liberar o acesso e acompanhe a conferência final quando o trabalho for concluído.'
+          'No ar-condicionado residencial, recomenda-se higienizar a cada 6 meses. Em hidromassagens e ofurôs, a limpeza periódica evita odores e mantém o filtro sempre livre de resíduos.'
       },
       {
-        pergunta: 'Como funciona o orçamento?',
+        pergunta: 'Preciso estar no local e como funciona o orçamento?',
         resposta:
-          'É simples e sem compromisso: você chama no WhatsApp, informa o serviço e envia fotos ou medidas aproximadas. Avaliamos na hora e respondemos com o valor e as opções de horário.'
+          'Basta alguém responsável receber a equipe e conferir o resultado no final. Para orçar sem compromisso, chame no WhatsApp informando o modelo ou enviando uma foto.'
       }
     ]
   };
 
   /**
    * Gera a URL oficial do WhatsApp com codificação segura da mensagem.
-   * @param {string} tipo - Chave em CONFIG.mensagens ('geral', 'ar-condicionado', 'hidrojateamento', 'flutuante')
+   * @param {string} tipo - Chave em CONFIG.mensagens ('geral', 'ar-condicionado', 'hidromassagem', 'flutuante')
    * @returns {string} URL completa https://wa.me/...
    */
   function gerarLinkWhatsApp(tipo = 'geral') {
