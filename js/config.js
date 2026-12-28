@@ -13,8 +13,8 @@
   const CONFIG = {
     // Identidade principal da empresa
     nomeMarca: NOME_MARCA,
-    slogan: 'Ar limpo. Banho impecável.',
-    palavraDestaqueHero: 'impecável',
+    slogan: 'Ar puro. Conforto renovado.',
+    palavraDestaqueHero: 'renovado',
     subtituloHero:
       'Limpeza e higienização de ar-condicionado, hidromassagem e ofurô. Deixamos tudo limpo, cheiroso e pronto para você aproveitar sem trabalho.',
     mensagemCentral:
@@ -69,7 +69,7 @@
       {
         pergunta: 'Quanto tempo leva a limpeza de um ar-condicionado?',
         resposta:
-          'Em média, cada aparelho leva entre 45 minutos e 1h30, dependendo do modelo (split, janela, cassete ou piso-teto) e do nível de sujeira acumulada.'
+          'Em média, cada aparelho leva entre 45 minutos e 1h30, dependendo do modelo (split ou janela) e do nível de sujeira acumulada.'
       },
       {
         pergunta: 'Como é feita a limpeza da hidromassagem ou do ofurô?',
