@@ -90,5 +90,5 @@ Atualmente o comparador usa ilustrações vetoriais em [`assets/img/antes-sujo.s
 | Linha do processo preenchida pelo scroll (vertical desktop / horizontal mobile) | [`js/effects.js`](js/effects.js) (`initProcessScrollFill`), [`css/sections.css`](css/sections.css) e [`css/responsive.css`](css/responsive.css) |
 | Bolhas subindo + canvas leve no CTA final | [`js/effects.js`](js/effects.js), [`js/water-hero.js`](js/water-hero.js) e [`css/effects.css`](css/effects.css) |
 | Loader inicial da sessão e suporte completo a `prefers-reduced-motion` | [`js/ui.js`](js/ui.js) (`initLoader`) e [`css/effects.css`](css/effects.css) |
-uso pessoal
+
 
